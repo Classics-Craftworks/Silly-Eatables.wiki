@@ -1,4 +1,4 @@
-### NOTE: This list is correct as of v1.0.0-beta1. Earlier versions will not have all of these recipes.
+### NOTE: This list is correct as of v1.0.0-beta3. Earlier versions will not have all of these recipes.
 
 ## Crafting Recipes
 
@@ -12,7 +12,7 @@
 
 * Dirt Cake
    * Nutrition: 1
-   * Saturation: 0.7
+   * Saturation: 0.5
    * Can always be eaten
    * Time to eat: 2.5s
 
@@ -20,7 +20,7 @@
 
 * Mud Pie
    * Nutrition: 1
-   * Saturation: 0.7
+   * Saturation: 0.5
    * Can always be eaten
    * Time to eat: 2.5s
 
@@ -28,11 +28,11 @@
 
 * Rock Cake
    * Nutrition: 7
-   * Saturation: 2.8
+   * Saturation: 3.0
    * Cannot always be eaten
    * Time to eat: 4.5s
 
-![image](https://i.imgur.com/Kd5P1Jx.png)
+![image](https://i.imgur.com/UrGcThB.png)
 
 * Sugar-coated Bedrock
    * Nutrition: 5
@@ -51,16 +51,16 @@
 ![image](https://i.imgur.com/0r46HLD.png)
 
 * Sugar Glass Block
-   * Nutrition: 0
-   * Saturation: 1.6
+   * Nutrition: 1
+   * Saturation: 1.5
    * Can always be eaten
    * Time to eat: 1.5s
 
 ![image](https://i.imgur.com/Q1nSind.png)
 
 * Sugar Glass Pane
-   * Nutrition: 0
-   * Saturation: 0.1
+   * Nutrition: 1
+   * Saturation: 0
    * Can always be eaten
    * Time to eat: 0.5s
 
