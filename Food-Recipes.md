@@ -1,4 +1,4 @@
-### NOTE: This list is correct as of v1.0.0-beta3. Earlier versions will not have all of these recipes.
+### NOTE: This list is correct as of v1.0.0. Earlier versions will not have all of these recipes.
 
 ## Crafting Recipes
 
