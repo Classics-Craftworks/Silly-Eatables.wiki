@@ -1,4 +1,4 @@
-### NOTE: This list is correct as of v1.0.0. Earlier versions will not have all of these recipes.
+### NOTE: This list is correct as of v1.1.0-beta1. Earlier versions will not have all of these recipes.
 
 ## Crafting Recipes
 
@@ -11,12 +11,12 @@
 ![image](https://i.imgur.com/9HujuwY.png)
 
 * Dirt Cake
-   * Nutrition: 1
-   * Saturation: 0.5
-   * Can always be eaten
-   * Time to eat: 2.5s
+   * Nutrition: 7
+   * Saturation: 3.0
+   * Cannot always be eaten
+   * Time to eat: 4.5s
 
-![image](https://i.imgur.com/n0oFBT2.png)
+![image](https://i.imgur.com/aq6QBLv.png)
 
 * Mud Pie
    * Nutrition: 1
