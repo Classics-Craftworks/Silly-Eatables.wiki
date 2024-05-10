@@ -1,4 +1,4 @@
-### NOTE: This list is correct as of v1.1.0-beta1. Earlier versions will not have all of these recipes.
+### NOTE: This list is correct as of v1.1.0-beta2. Earlier versions will not have all of these recipes, or the recipes may have changed.
 
 ## Crafting Recipes
 
@@ -65,3 +65,11 @@
    * Time to eat: 0.5s
 
 ![image](https://i.imgur.com/ssQBu8L.png)
+
+* Cotton Candy
+   * Nutrition: 1
+   * Saturation: 0
+   * Cannot always be eaten
+   * Time to eat: 1.6s
+
+![image](https://i.imgur.com/p4zNpOn.png)
