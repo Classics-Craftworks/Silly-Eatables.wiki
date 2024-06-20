@@ -1,6 +1,6 @@
-### NOTE: This list is correct as of v1.1.0. Earlier versions will not have all of these recipes, or the recipes may have changed.
+**NOTE: This list is correct as of v1.1.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
-## Crafting Recipes
+***
 
 * Cotton Candy
    * Nutrition: 0
