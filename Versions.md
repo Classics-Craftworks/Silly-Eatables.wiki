@@ -1,17 +1,17 @@
 ## 1.21
 | Minecraft Version | Silly Eatables Version |
 | :--: | :--: |
-| 24w34a - 24w37a |  [v1.3.0-beta7](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v1.3.0-beta7) |
+| 24w34a - 24w38a | [v1.3.0-beta8](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v1.3.0-beta8) |
 | 24w33a |  [v1.3.0-beta1](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v1.3.0-beta1) |
-| **1.21 - 1.21.1** |  [**v1.2.0**](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v1.2.0) |
-| 1.21-pre3 - 1.21-rc1 |  [v1.1.0-beta7](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v1.1.0-beta7) |
-| 24w21a - 1.21-pre2 |  [v1.1.0-beta6](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v1.1.0-beta6) |
-| 24w19a - 24w20a |  [v1.1.0-beta3](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v1.1.0-beta3) |
-| 24w18a |  [v1.1.0-beta1](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v1.1.0-beta1) |
+| **1.21 - 1.21.1** | [**v1.2.0**](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v1.2.0) |
+| 1.21-pre3 - 1.21-rc1 | [v1.1.0-beta7](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v1.1.0-beta7) |
+| 24w21a - 1.21-pre2 | [v1.1.0-beta6](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v1.1.0-beta6) |
+| 24w19a - 24w20a | [v1.1.0-beta3](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v1.1.0-beta3) |
+| 24w18a | [v1.1.0-beta1](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v1.1.0-beta1) |
 
 ## 1.20
 | Minecraft Version | Silly Eatables Version |
 | :--: | :--: |
-| **1.20.5 - 1.20.6** |  [**v1.0.2**](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v1.0.2) |
-| 1.20.5-pre1 - 1.20.5-rc3 |  [v1.0.0-beta5](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v1.0.0-beta5) |
-| 24w13a - 24w14a |  [v1.0.0-beta2](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v1.0.0-beta2) |
+| **1.20.5 - 1.20.6** | [**v1.0.2**](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v1.0.2) |
+| 1.20.5-pre1 - 1.20.5-rc3 | [v1.0.0-beta5](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v1.0.0-beta5) |
+| 24w13a - 24w14a | [v1.0.0-beta2](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v1.0.0-beta2) |
