@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v1.2.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v1.3.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -71,6 +71,7 @@
    * Saturation: 0
    * Cannot always be eaten
    * Time to eat: 1.6s
+   * Cooldown: 1.5s
    * Grants 7 seconds of Nausea V when eaten
 
 ![image](https://i.imgur.com/f3ngozo.png)
@@ -80,6 +81,7 @@
    * Saturation: 0
    * Cannot always be eaten
    * Time to eat: 1.6s
+   * Cooldown: 2s
    * Deals Instant Damage when eaten
 
 ![image](https://i.imgur.com/br45b1l.png)
