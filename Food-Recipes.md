@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v1.3.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v2.0.0-beta3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -72,7 +72,7 @@
    * Cannot always be eaten
    * Time to eat: 1.6s
    * Cooldown: 1.5s
-   * Grants 7 seconds of Nausea V when eaten
+   * Grants 7 seconds of Nausea III when eaten
 
 ![image](https://i.imgur.com/f3ngozo.png)
 
@@ -85,3 +85,40 @@
    * Deals Instant Damage when eaten
 
 ![image](https://i.imgur.com/br45b1l.png)
+
+- Stick of Butter *(Shapeless recipe)*
+  - Nutrition: 2
+  - Saturation: 0
+  - Time to eat: 1.1s
+  - Cannot always eat
+
+![image](https://i.imgur.com/COnGYaW.png)
+
+- Butter Block *(Shapeless recipe)*
+  - Nutrition: 4
+  - Saturation: 2
+  - Time to eat: 3.2s
+  - Cannot always eat
+
+![image](https://i.imgur.com/4997tO0.png)
+
+- Butter Nugget *(Shapeless recipe)*
+  - Nutrition: 0.5
+  - Saturation: 0
+  - Time to eat: 0.5s
+  - Cannot always eat
+
+![image](https://i.imgur.com/M9ML2qI.png)
+
+- Enchanted Golden Carrot
+  - Nutrition: 6
+  - Saturation: 14.4
+  - Time to eat: 1.6s
+  - Cannot always eat
+  - Grants the following effects when eaten:
+    - Absorption II for 60 seconds
+    - Regeneration II for 20 seconds
+    - Fire Resistance I for 2 minutes
+    - Resistance I for 2 minutes
+
+![image](https://i.imgur.com/68RSvcY.png)
