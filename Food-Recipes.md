@@ -92,7 +92,7 @@
   - Time to eat: 1.1s
   - Cannot always eat
 
-![image](https://i.imgur.com/COnGYaW.png)
+![image](https://i.imgur.com/dPPYIR9.png)
 
 - Butter Block *(Shapeless recipe)*
   - Nutrition: 4
@@ -100,7 +100,7 @@
   - Time to eat: 3.2s
   - Cannot always eat
 
-![image](https://i.imgur.com/4997tO0.png)
+![image](https://i.imgur.com/llN2tFt.png)
 
 - Butter Nugget *(Shapeless recipe)*
   - Nutrition: 0.5
@@ -108,7 +108,7 @@
   - Time to eat: 0.5s
   - Cannot always eat
 
-![image](https://i.imgur.com/M9ML2qI.png)
+![image](https://i.imgur.com/q7aohWB.png)
 
 - Enchanted Golden Carrot
   - Nutrition: 6
@@ -121,4 +121,4 @@
     - Fire Resistance I for 2 minutes
     - Resistance I for 2 minutes
 
-![image](https://i.imgur.com/68RSvcY.png)
+![image](https://i.imgur.com/I6Bz4Be.png)
