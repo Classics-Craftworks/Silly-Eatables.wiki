@@ -100,7 +100,7 @@
   - Time to eat: 1.8s
   - Cannot always eat
 
-![image](https://i.imgur.com/nkpl5Vw.png)
+![image](https://i.imgur.com/3c7KlI4.png)
 
 - Block of Butter *(Shapeless recipe)*
   - Nutrition: 4
@@ -116,7 +116,7 @@
   - Time to eat: 3.8s
   - Cannot always eat
 
-![image](https://i.imgur.com/X1lCHfP.png)
+![image](https://i.imgur.com/27hga56.png)
 
 - Nugget of Butter *(Shapeless recipe)*
   - Nutrition: 0.5
