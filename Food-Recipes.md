@@ -102,7 +102,7 @@
 
 ![image](https://i.imgur.com/3c7KlI4.png)
 
-- Block of Butter *(Shapeless recipe)*
+- Smooth Block of Butter *(Shapeless recipe)*
   - Nutrition: 4
   - Saturation: 2
   - Time to eat: 3.2s
