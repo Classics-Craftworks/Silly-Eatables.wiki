@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v2.0.0-beta3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v2.0.0-beta4. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -72,7 +72,7 @@
    * Cannot always be eaten
    * Time to eat: 1.6s
    * Cooldown: 1.5s
-   * Grants 7 seconds of Nausea III when eaten
+   * Grants 5 seconds of Nausea III when eaten
 
 ![image](https://i.imgur.com/f3ngozo.png)
 
@@ -94,7 +94,15 @@
 
 ![image](https://i.imgur.com/dPPYIR9.png)
 
-- Butter Block *(Shapeless recipe)*
+- Clump of Butter *(Shapeless recipe)*
+  - Nutrition: 2
+  - Saturation: 0
+  - Time to eat: 1.8s
+  - Cannot always eat
+
+![image](https://i.imgur.com/nkpl5Vw.png)
+
+- Block of Butter *(Shapeless recipe)*
   - Nutrition: 4
   - Saturation: 2
   - Time to eat: 3.2s
@@ -102,7 +110,15 @@
 
 ![image](https://i.imgur.com/llN2tFt.png)
 
-- Butter Nugget *(Shapeless recipe)*
+- Clumpy Block of Butter *(Shapeless recipe)*
+  - Nutrition: 4
+  - Saturation: 2
+  - Time to eat: 3.8s
+  - Cannot always eat
+
+![image](https://i.imgur.com/X1lCHfP.png)
+
+- Nugget of Butter *(Shapeless recipe)*
   - Nutrition: 0.5
   - Saturation: 0
   - Time to eat: 0.5s
@@ -120,5 +136,6 @@
     - Regeneration II for 20 seconds
     - Fire Resistance I for 2 minutes
     - Resistance I for 2 minutes
+    - Slowness V for 10 seconds
 
 ![image](https://i.imgur.com/I6Bz4Be.png)
