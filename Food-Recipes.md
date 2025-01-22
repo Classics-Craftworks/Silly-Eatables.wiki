@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v2.0.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v2.1.0-beta3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -139,3 +139,27 @@
     - Slowness V for 10 seconds
 
 ![image](https://i.imgur.com/I6Bz4Be.png)
+
+- Added “Milk Chocolate Bar” recipe
+   * Nutrition: 3
+   * Saturation: 1
+   * Cannot always be eaten
+   * Time to eat: 1.2s
+
+![image](https://i.imgur.com/mYAKi94.png)
+
+- Added “Dark Chocolate Bar” recipe
+   * Nutrition: 3
+   * Saturation: 1
+   * Cannot always be eaten
+   * Time to eat: 1.2s
+
+![image](https://i.imgur.com/ey1RIn7.png)
+
+- Added “Orange Chocolate Bar” recipe
+   * Nutrition: 3
+   * Saturation: 1
+   * Cannot always be eaten
+   * Time to eat: 1.2s
+
+![image](https://i.imgur.com/iGE4hAa.png)
