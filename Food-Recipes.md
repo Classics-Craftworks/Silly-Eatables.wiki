@@ -140,7 +140,7 @@
 
 ![image](https://i.imgur.com/I6Bz4Be.png)
 
-- Added “Milk Chocolate Bar” recipe
+- Milk Chocolate Bar
    * Nutrition: 3
    * Saturation: 1
    * Cannot always be eaten
@@ -148,7 +148,7 @@
 
 ![image](https://i.imgur.com/mYAKi94.png)
 
-- Added “Dark Chocolate Bar” recipe
+- Dark Chocolate Bar
    * Nutrition: 3
    * Saturation: 1
    * Cannot always be eaten
@@ -156,7 +156,7 @@
 
 ![image](https://i.imgur.com/ey1RIn7.png)
 
-- Added “Orange Chocolate Bar” recipe
+- Orange Chocolate Bar
    * Nutrition: 3
    * Saturation: 1
    * Cannot always be eaten
