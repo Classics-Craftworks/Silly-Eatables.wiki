@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v2.1.0-beta3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v2.1.0-beta5. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -81,7 +81,7 @@
    * Saturation: 0
    * Cannot always be eaten
    * Time to eat: 1.6s
-   * Cooldown: 2s
+   * Cooldown: 4s
    * Deals Instant Damage when eaten
 
 ![image](https://i.imgur.com/br45b1l.png)
@@ -163,3 +163,14 @@
    * Time to eat: 1.2s
 
 ![image](https://i.imgur.com/iGE4hAa.png)
+
+* Sweet TNT
+   * Nutrition: 0.5
+   * Saturation: 0
+   * Cannot always be eaten
+   * Time to eat: 1.6s
+   * Cooldown: 4s
+   * Deals Instant Damage when eaten
+   * Grants 10 seconds of Speed when eaten
+
+![image](https://i.imgur.com/eFWiQ8Q.png)
