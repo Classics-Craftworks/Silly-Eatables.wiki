@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v3.0.0-pre1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v3.2.0-beta3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -174,3 +174,12 @@
    * Grants 10 seconds of Speed when eaten
 
 ![image](https://i.imgur.com/eFWiQ8Q.png)
+
+* Super Sugar
+   * Nutrition: 1
+   * Saturation: 0
+   * Cannot always be eaten
+   * Time to eat: 0.6s
+   * Grants 15 seconds of Speed V when eaten
+
+![image](https://i.imgur.com/fS9o42R.png)
