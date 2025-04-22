@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v3.2.0-beta3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v3.2.0-beta3. Earlier versions will not have all of these recipes, or the recipes and values may have changed.**
 
 ***
 
@@ -182,4 +182,4 @@
    * Time to eat: 0.6s
    * Grants 15 seconds of Speed V when eaten
 
-![image](https://i.imgur.com/fS9o42R.png)
+![image](https://i.imgur.com/W7igZt8.png)
