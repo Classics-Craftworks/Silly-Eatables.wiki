@@ -25,4 +25,4 @@
 | Sugar Glass Block | ![image](https://i.imgur.com/Q1nSind.png) | 2 | 1.5 | 1.6s | -
 | Sugar Glass Pane | ![image](https://i.imgur.com/ssQBu8L.png) | 1 | 0.5 | 0.8s | -
 | Super Sugar | ![image](https://i.imgur.com/W7igZt8.png) | 3 | 2 | 0.4s | Speed V (15s)
-| Sweet TNT | ![image](https://i.imgur.com/eFWiQ8Q.png) | 5 | 3 | 2.4s | Instant Damage, Speed I (10s)
+| Sweet TNT | ![image](https://i.imgur.com/eFWiQ8Q.png) | 5 | 3 | 2.4s | Instant Damage, Speed I (10s) + 4s cooldown
