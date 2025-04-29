@@ -1,185 +1,28 @@
-**NOTE: This list is correct as of v3.2.0-beta3. Earlier versions will not have all of these recipes, or the recipes and values may have changed.**
+**NOTE: This list is correct as of v3.2.0-beta4. Earlier versions will not have all of these recipes, or the recipes and values may have changed.**
 
 ***
 
-* Cotton Candy
-   * Nutrition: 0
-   * Saturation: 1.5
-   * Can always be eaten
-   * Time to eat: 1s
-
-![image](https://i.imgur.com/9HujuwY.png)
-
-* Dirt Cake
-   * Nutrition: 7
-   * Saturation: 3
-   * Cannot always be eaten
-   * Time to eat: 4.5s
-
-![image](https://i.imgur.com/aq6QBLv.png)
-
-* Mud Pie *(Shapeless recipe)*
-   * Nutrition: 4
-   * Saturation: 2
-   * Cannot always be eaten
-   * Time to eat: 1.6s
-
-![image](https://i.imgur.com/JFwI8A0.png)
-
-* Rock Cake
-   * Nutrition: 7
-   * Saturation: 3
-   * Cannot always be eaten
-   * Time to eat: 4.5s
-
-![image](https://i.imgur.com/UrGcThB.png)
-
-* Sugar-Coated Bedrock
-   * Nutrition: 5
-   * Saturation: 3
-   * Cannot always be eaten
-   * Time to eat: 10s
-
-![image](https://i.imgur.com/siFxcSE.png)
-
-* Sugar-Coated Obsidian
-   * Nutrition: 2
-   * Saturation: 1.5
-   * Cannot always be eaten
-   * Time to eat: 7.5s
-
-![image](https://i.imgur.com/0r46HLD.png)
-
-* Sugar Glass Block
-   * Nutrition: 1
-   * Saturation: 1.5
-   * Can always be eaten
-   * Time to eat: 1.5s
-
-![image](https://i.imgur.com/Q1nSind.png)
-
-* Sugar Glass Pane
-   * Nutrition: 1
-   * Saturation: 0
-   * Can always be eaten
-   * Time to eat: 0.5s
-
-![image](https://i.imgur.com/ssQBu8L.png)
-
-* Strange Potato
-   * Nutrition: 1
-   * Saturation: 0
-   * Cannot always be eaten
-   * Time to eat: 1.6s
-   * Cooldown: 1.5s
-   * Grants 5 seconds of Nausea III when eaten
-
-![image](https://i.imgur.com/f3ngozo.png)
-
-* Explosive Treat *(Shapeless recipe)*
-   * Nutrition: 2
-   * Saturation: 0
-   * Cannot always be eaten
-   * Time to eat: 1.6s
-   * Cooldown: 4s
-   * Deals Instant Damage when eaten
-
-![image](https://i.imgur.com/br45b1l.png)
-
-- Stick of Butter *(Shapeless recipe)*
-  - Nutrition: 2
-  - Saturation: 0
-  - Time to eat: 1.1s
-  - Cannot always eat
-
-![image](https://i.imgur.com/dPPYIR9.png)
-
-- Clump of Butter *(Shapeless recipe)*
-  - Nutrition: 2
-  - Saturation: 0
-  - Time to eat: 1.8s
-  - Cannot always eat
-
-![image](https://i.imgur.com/3c7KlI4.png)
-
-- Smooth Block of Butter *(Shapeless recipe)*
-  - Nutrition: 4
-  - Saturation: 2
-  - Time to eat: 3.2s
-  - Cannot always eat
-
-![image](https://i.imgur.com/llN2tFt.png)
-
-- Clumpy Block of Butter *(Shapeless recipe)*
-  - Nutrition: 4
-  - Saturation: 2
-  - Time to eat: 3.8s
-  - Cannot always eat
-
-![image](https://i.imgur.com/27hga56.png)
-
-- Nugget of Butter *(Shapeless recipe)*
-  - Nutrition: 0.5
-  - Saturation: 0
-  - Time to eat: 0.5s
-  - Cannot always eat
-
-![image](https://i.imgur.com/q7aohWB.png)
-
-- Enchanted Golden Carrot
-  - Nutrition: 6
-  - Saturation: 14.4
-  - Time to eat: 1.6s
-  - Cannot always eat
-  - Grants the following effects when eaten:
-    - Absorption II for 60 seconds
-    - Regeneration II for 20 seconds
-    - Fire Resistance I for 2 minutes
-    - Resistance I for 2 minutes
-    - Slowness V for 10 seconds
-
-![image](https://i.imgur.com/I6Bz4Be.png)
-
-- Milk Chocolate Bar
-   * Nutrition: 3
-   * Saturation: 1
-   * Cannot always be eaten
-   * Time to eat: 1.2s
-
-![image](https://i.imgur.com/mYAKi94.png)
-
-- Dark Chocolate Bar
-   * Nutrition: 3
-   * Saturation: 1
-   * Cannot always be eaten
-   * Time to eat: 1.2s
-
-![image](https://i.imgur.com/ey1RIn7.png)
-
-- Orange Chocolate Bar
-   * Nutrition: 3
-   * Saturation: 1
-   * Cannot always be eaten
-   * Time to eat: 1.2s
-
-![image](https://i.imgur.com/iGE4hAa.png)
-
-* Sweet TNT
-   * Nutrition: 0.5
-   * Saturation: 0
-   * Cannot always be eaten
-   * Time to eat: 1.6s
-   * Cooldown: 4s
-   * Deals Instant Damage when eaten
-   * Grants 10 seconds of Speed when eaten
-
-![image](https://i.imgur.com/eFWiQ8Q.png)
-
-* Super Sugar
-   * Nutrition: 1
-   * Saturation: 0
-   * Cannot always be eaten
-   * Time to eat: 0.6s
-   * Grants 15 seconds of Speed V when eaten
-
-![image](https://i.imgur.com/W7igZt8.png)
+| Item Name | Recipe | Nutrition | Saturation | Consume Time | Effects when consumed |
+| :--: | :--: | :--: | :--: | :--: | :--: |
+| Clump of Butter | ![image](https://i.imgur.com/3c7KlI4.png) (Shapeless) | 2 | 1 | 1.2s | -
+| Clumpy Block of Butter | ![image](https://i.imgur.com/27hga56.png) (Shapeless) | 5 | 7 | 2.4s | -
+| Cotton Candy | ![image](https://i.imgur.com/9HujuwY.png) | 2 | 0.5 | 0.4s | -
+| Dark Chocolate Bar | ![image](https://i.imgur.com/ey1RIn7.png) | 4 | 4.5 | 0.8s | -
+| Dirt Cake | ![image](https://i.imgur.com/aq6QBLv.png) | 5 | 3 | 2.4s | -
+| Dragon Cake | ![image](https://i.imgur.com/mG6T3N2.png) | 8 | 10 | 2.4s | Levitation III (3s), Speed III (1m), Resistance III (30s), Strength II (15s)
+| Enchanted Golden Carrot | ![image](https://i.imgur.com/I6Bz4Be.png) | 6 | 14.4 | 1.6s | Absorption II (1m), Regeneration II (40s), Fire Resistance I & Resistance I (2m), Slowness V (20s)
+| Explosive Treat | ![image](https://i.imgur.com/br45b1l.png) (Shapeless) | 2 | 0.5 | 1.6s | Instant Damage + 4s cooldown
+| Milk Chocolate Bar | ![image](https://i.imgur.com/mYAKi94.png) | 4 | 3.5 | 0.8s | -
+| Mud Pie | ![image](https://i.imgur.com/JFwI8A0.png) (Shapeless) | 4 | 2.5 | 2.4s | -
+| Nugget of Butter | ![image](https://i.imgur.com/q7aohWB.png) (Shapeless) | 1 | 0.5 | 0.4s | -
+| Orange Chocolate Bar | ![image](https://i.imgur.com/iGE4hAa.png) | 4 | 4 | 0.8s | -
+| Rock Cake | ![image](https://i.imgur.com/UrGcThB.png) | 4 | 3 | 2.4s | -
+| Smooth Block of Butter | ![image](https://i.imgur.com/llN2tFt.png) (Shapeless) | 7 | 9 | 2s | -
+| Stick of Butter | ![image](https://i.imgur.com/dPPYIR9.png) (Shapeless) | 3 | 2 | 0.8s | -
+| Strange Potato | ![image](https://i.imgur.com/f3ngozo.png) | 2 | 1 | 1.6s | Nausea III (10s) + Potato turns into Poisonous Potato + 1.5s cooldown
+| Sugar-coated Bedrock | ![image](https://i.imgur.com/siFxcSE.png) | 6 | 4 | 6s | -
+| Sugar-coated Obsidian | ![image](https://i.imgur.com/0r46HLD.png) | 5 | 4 | 4s | -
+| Sugar Glass Block | ![image](https://i.imgur.com/Q1nSind.png) | 2 | 1.5 | 1.6s | -
+| Sugar Glass Pane | ![image](https://i.imgur.com/ssQBu8L.png) | 1 | 0.5 | 0.8s | -
+| Super Sugar | ![image](https://i.imgur.com/W7igZt8.png) | 3 | 2 | 0.4s | Speed V (15s)
+| Sweet TNT | ![image](https://i.imgur.com/eFWiQ8Q.png) | 5 | 3 | 2.4s | Instant Damage, Speed I (10s)
