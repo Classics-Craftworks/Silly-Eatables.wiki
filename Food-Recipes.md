@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v3.2.0. Earlier versions will not have all of these recipes, or the recipes and values may have changed.**
+**NOTE: This list is correct as of v3.3.0-beta1. Earlier versions will not have all of these recipes, or the recipes and values may have changed.**
 
 ***
 
@@ -13,7 +13,7 @@
 | Enchanted Golden Carrot | ![image](https://i.imgur.com/I6Bz4Be.png) | 6 | 14.4 | 1.6s | Absorption II (1m), Regeneration II (40s), Fire Resistance I & Resistance I (2m), Slowness V (20s)
 | Explosive Treat | ![image](https://i.imgur.com/br45b1l.png) (Shapeless) | 2 | 0.5 | 1.6s | Instant Damage + 4s cooldown
 | Milk Chocolate Bar | ![image](https://i.imgur.com/mYAKi94.png) | 4 | 3.5 | 0.8s | -
-| "Mango" | ![image](https://i.imgur.com/ry47PGt.png) (Shapeless) | 4 | 2.4 | 1.6s | -
+| "Mango" | ![image](https://i.imgur.com/OVz2PU7.png) (Shapeless) | 4 | 2.4 | 1.6s | -
 | Mud Pie | ![image](https://i.imgur.com/JFwI8A0.png) (Shapeless) | 4 | 2.5 | 2.4s | -
 | Nugget of Butter | ![image](https://i.imgur.com/q7aohWB.png) (Shapeless) | 1 | 0.5 | 0.4s | -
 | Orange Chocolate Bar | ![image](https://i.imgur.com/iGE4hAa.png) | 4 | 4 | 0.8s | -
