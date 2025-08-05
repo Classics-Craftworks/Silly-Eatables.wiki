@@ -4,7 +4,7 @@ Are there recipes in Silly Eatables that don’t interest you? No problem! Follo
 
 1. Extract the `SillyEatables.zip` file using a program such as WinRAR or 7-Zip
 2. Open the extracted folder
-3. Open `data/minecraft` folder
+3. Open `data/minecraft` folder (or `data/silly_eatables` in v4.0.0+)
 4. Locate the recipe(s) you want to remove
 5. Delete the relevant `.json` file(s) of the recipes you want to remove
 6. Return back to the root of the extracted folder (contains the `data` folder, `pack.png` & `pack.mcmeta`)
@@ -14,7 +14,7 @@ Are there recipes in Silly Eatables that don’t interest you? No problem! Follo
 
 1. Extract the `SillyEatables.jar` file using a program such as WinRAR or 7-Zip
 2. Open the extracted folder
-3. Open `data/minecraft` folder
+3. Open `data/minecraft` folder (or `data/silly_eatables` in v4.0.0+)
 4. Locate the recipe(s) you want to remove
 5. Delete the relevant `.json` file(s) of the recipes you want to remove
 6. Return back to the root of the extracted folder (contains the `data` folder, `pack.png` & `pack.mcmeta`)
