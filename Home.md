@@ -6,7 +6,7 @@ Here you can find a list of all recipes provided by the data pack & mod.
 
 * [Food Recipes](https://github.com/TheClassic36/Silly-Eatables/wiki/Food-Recipes)
 
-Are there recipes in Silly Eatables that don’t interest you? No problem! Follow [these steps](https://github.com/Classic36-Media/Silly-Eatables/wiki/Removing-Recipes) to tailor Silly Eatables to your needs.
+Are there recipes in Silly Eatables that don’t interest you? No problem! Follow [these steps](https://github.com/Classic36-Media/Silly-Eatables/wiki/How-to-remove-recipes) to tailor Silly Eatables to your needs.
 
 ## Versions
 
