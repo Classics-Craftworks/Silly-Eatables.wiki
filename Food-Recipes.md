@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v4.0.0-beta2. Earlier versions will not have all of these recipes, or the recipes and values may have changed.**
+**NOTE: This list is correct as of v4.0.0-beta3. Earlier versions will not have all of these recipes, or the recipes and values may have changed.**
 
 ***
 
@@ -19,6 +19,7 @@
 | Nugget of Butter | ![image](https://i.imgur.com/q7aohWB.png) (Shapeless) | 1 | 0.5 | 0.4s | -
 | Orange Chocolate Bar | ![image](https://i.imgur.com/iGE4hAa.png) | 4 | 4 | 0.8s | -
 | Rock Cake | ![image](https://i.imgur.com/UrGcThB.png) | 4 | 3 | 2.4s | -
+| Scoop of Ice Cream | ![image](https://i.imgur.com/TzzqCbW.png) | 2 | 1.2 | 0.8s | Intentionally doesn't work. You're not allowed a treat today.
 | Smooth Block of Butter | ![image](https://i.imgur.com/llN2tFt.png) (Shapeless) | 7 | 9 | 2s | -
 | Stick of Butter | ![image](https://i.imgur.com/dPPYIR9.png) (Shapeless) | 3 | 2 | 0.8s | -
 | Strange Potato | ![image](https://i.imgur.com/f3ngozo.png) | 2 | 1 | 1.6s | Nausea III (10s) + Potato turns into Poisonous Potato + 1.5s cooldown
