@@ -1,7 +1,7 @@
 ## 1.21
 | Minecraft Version | Silly Eatables Version |
 | :--: | :--: |
-| 25w31a - 25w33a | [v4.0.0-beta3](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v4.0.0-beta3) |
+| 25w31a - 25w34b | [v4.0.0-beta4](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v4.0.0-beta4) |
 | **1.21.5 - 1.21.8** | [**v3.2.2**](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v3.2.2) |
 | 1.21.8-rc1 | [v3.2.2-pre1](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v3.2.2-pre1) |
 | 1.21.5 - 1.21.7 | [v3.2.1](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v3.2.1) |
