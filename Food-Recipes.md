@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v4.0.0-beta3. Earlier versions will not have all of these recipes, or the recipes and values may have changed.**
+**NOTE: This list is correct as of v4.0.0-beta4. Earlier versions will not have all of these recipes, or the recipes and values may have changed.**
 
 ***
 
@@ -13,14 +13,16 @@
 | Enchanted Golden Carrot | ![image](https://i.imgur.com/I6Bz4Be.png) | 6 | 14.4 | 1.6s | Absorption II (1m), Regeneration II (40s), Fire Resistance I & Resistance I (2m), Slowness V (20s)
 | Explosive Treat | ![image](https://i.imgur.com/br45b1l.png) (Shapeless) | 2 | 0.5 | 1.6s | Instant Damage + 4s cooldown
 | Ice Cream Cone | ![image](https://i.imgur.com/PfELpi4.png) (Shapeless) | 4 | 2.4 | 1.2s | -
+| Ice Pop | ![image](https://i.imgur.com/8wvAiuQ.png) | 2 | 0.6 | 0.8s | Slowness III (5s)
 | Milk Chocolate Bar | ![image](https://i.imgur.com/mYAKi94.png) | 4 | 3.5 | 0.8s | -
 | "Mango" | ![image](https://i.imgur.com/OVz2PU7.png) (Shapeless) | 4 | 2.4 | 1.6s | -
 | Mud Pie | ![image](https://i.imgur.com/JFwI8A0.png) (Shapeless) | 4 | 2.5 | 2.4s | -
 | Nugget of Butter | ![image](https://i.imgur.com/q7aohWB.png) (Shapeless) | 1 | 0.5 | 0.4s | -
 | Orange Chocolate Bar | ![image](https://i.imgur.com/iGE4hAa.png) | 4 | 4 | 0.8s | -
 | Rock Cake | ![image](https://i.imgur.com/UrGcThB.png) | 4 | 3 | 2.4s | -
-| Scoop of Ice Cream | ![image](https://i.imgur.com/TzzqCbW.png) | 2 | 1.2 | 0.8s | Intentionally doesn't work. You're not allowed a treat today.
+| Scoop of Ice Cream | ![image](https://i.imgur.com/TzzqCbW.png) | 2 | 1.2 | 0.8s | You don't consume the item.
 | Smooth Block of Butter | ![image](https://i.imgur.com/llN2tFt.png) (Shapeless) | 7 | 9 | 2s | -
+| Spice Pop | ![image](https://i.imgur.com/nTZD3CL.png) | 2 | 0.6 | 0.8s | Swiftness III (5s)
 | Stick of Butter | ![image](https://i.imgur.com/dPPYIR9.png) (Shapeless) | 3 | 2 | 0.8s | -
 | Strange Potato | ![image](https://i.imgur.com/f3ngozo.png) | 2 | 1 | 1.6s | Nausea III (10s) + Potato turns into Poisonous Potato + 1.5s cooldown
 | Sugar-coated Bedrock | ![image](https://i.imgur.com/siFxcSE.png) | 6 | 4 | 6s | -
