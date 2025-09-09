@@ -5,12 +5,6 @@
 | 25w35a | [v4.0.0-pre1](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v4.0.0-pre1) |
 | 25w31a - 25w34b | [v4.0.0-beta4](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v4.0.0-beta4) |
 | **1.21.5 - 1.21.8** | [**v3.2.2**](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v3.2.2) |
-| 1.21.8-rc1 | [v3.2.2-pre1](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v3.2.2-pre1) |
-| 1.21.5 - 1.21.7 | [v3.2.1](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v3.2.1) |
-| 1.21.7-rc1 - 1.21.7-rc2 | [v3.2.1-pre1](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v3.2.1-pre1) |
-| 1.21.5 - 1.21.6 | [v3.2.0](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v3.2.0) |
-| 25w15a - 1.21.6-rc1 | [v3.2.0-pre3](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v3.2.0-pre3) |
-| 1.21.5 | [v3.1.0](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v3.1.0) |
 | 1.21.5-pre2 - 1.21.5-rc2 | [v3.0.0-pre1](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v3.0.0-pre1) |
 | 25w10a - 1.21.5-pre1 | [v2.1.0-pre1](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v2.1.0-pre1) |
 | 25w06a - 25w09b | [v2.1.0-beta10](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v2.1.0-beta10) |
