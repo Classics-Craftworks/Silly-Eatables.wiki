@@ -3,7 +3,7 @@
 ### 1.21.9
 | Minecraft Version | Silly Eatables Version |
 | :--: | :--: |
-| 25w36a - 25w37a | [v4.0.0-pre3](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v4.0.0-pre3) |
+| 25w36a - 1.21.9-pre1 | [v4.0.0-pre3](https://modrinth.com/datapack/silly-eatables/version/v4.0.0-pre3) |
 | 25w35a | [v4.0.0-pre1](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v4.0.0-pre1) |
 | 25w31a - 25w34b | [v4.0.0-beta4](https://github.com/Classic36-Media/Silly-Eatables/releases/tag/v4.0.0-beta4) |
 
