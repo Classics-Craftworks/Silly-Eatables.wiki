@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v4.0.0-beta4. Earlier versions will not have all of these recipes, or the recipes and values may have changed.**
+**NOTE: This list is correct as of v4.0.0. Earlier versions will not have all of these recipes, or the recipes and values may have changed.**
 
 ***
 
