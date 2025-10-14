@@ -1,12 +1,14 @@
-**NOTE: This list is correct as of v4.0.0. Earlier versions will not have all of these recipes, or the recipes and values may have changed.**
+**NOTE: This list is correct as of v4.1.0-beta2. Earlier versions will not have all of these recipes, or the recipes and values may have changed.**
 
 ***
 
 | Item Name | Recipe | Nutrition | Saturation | Consume Time | Effects when consumed |
 | :--: | :--: | :--: | :--: | :--: | :--: |
+| Baked Bean | ![image](https://i.postimg.cc/7ZZRZ017/SCR-20251012-tzfi.png) | 1 | 0.3 | 0.6s | -
 | Clump of Butter | ![image](https://i.imgur.com/3c7KlI4.png) (Shapeless) | 2 | 1 | 1.2s | -
 | Clumpy Block of Butter | ![image](https://i.imgur.com/27hga56.png) (Shapeless) | 5 | 7 | 2.4s | -
 | Cotton Candy | ![image](https://i.imgur.com/9HujuwY.png) | 2 | 0.5 | 0.4s | -
+| Cursed Bean | ![image](https://i.postimg.cc/httYtT8T/SCR-20251012-txnq.png) | 1 | 0.1 | 0.6s | Wither III (5s)
 | Dark Chocolate Bar | ![image](https://i.imgur.com/ey1RIn7.png) | 4 | 4.5 | 0.8s | -
 | Dirt Cake | ![image](https://i.imgur.com/aq6QBLv.png) | 5 | 3 | 2.4s | -
 | Dragon Cake | ![image](https://i.imgur.com/mG6T3N2.png) | 8 | 10 | 2.4s | Levitation III (3s), Speed III (1m), Resistance III (30s), Strength II (15s)
@@ -14,6 +16,7 @@
 | Explosive Treat | ![image](https://i.imgur.com/br45b1l.png) (Shapeless) | 2 | 0.5 | 1.6s | Instant Damage + 4s cooldown
 | Ice Cream Cone | ![image](https://i.imgur.com/PfELpi4.png) (Shapeless) | 4 | 2.4 | 1.2s | -
 | Ice Pop | ![image](https://i.imgur.com/8wvAiuQ.png) | 2 | 0.6 | 0.8s | Slowness III (5s)
+| Magic Bean | ![image](https://i.postimg.cc/522r2L5z/SCR-20251012-txkv.png) | 1 | 0.5 | 0.6s | -
 | Milk Chocolate Bar | ![image](https://i.imgur.com/mYAKi94.png) | 4 | 3.5 | 0.8s | -
 | "Mango" | ![image](https://i.imgur.com/OVz2PU7.png) (Shapeless) | 4 | 2.4 | 1.6s | -
 | Mud Pie | ![image](https://i.imgur.com/JFwI8A0.png) (Shapeless) | 4 | 2.5 | 2.4s | -
