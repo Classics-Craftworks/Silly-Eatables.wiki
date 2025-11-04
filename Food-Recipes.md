@@ -1,10 +1,11 @@
-**NOTE: This list is correct as of v4.1.0-beta2. Earlier versions will not have all of these recipes, or the recipes and values may have changed.**
+**NOTE: This list is correct as of v4.1.0-beta6. Earlier versions will not have all of these recipes, or the recipes and values may have changed.**
 
 ***
 
 | Item Name | Recipe | Nutrition | Saturation | Consume Time | Effects when consumed |
 | :--: | :--: | :--: | :--: | :--: | :--: |
 | Baked Bean | ![image](https://i.postimg.cc/7ZZRZ017/SCR-20251012-tzfi.png) | 1 | 0.3 | 0.6s | -
+| Block of Beans | ![image](https://i.postimg.cc/P5XsmyTT/SCR-20251102-okhi.png) | 4 | 5 | 2.4s | -
 | Clump of Butter | ![image](https://i.imgur.com/3c7KlI4.png) (Shapeless) | 2 | 1 | 1.2s | -
 | Clumpy Block of Butter | ![image](https://i.imgur.com/27hga56.png) (Shapeless) | 5 | 7 | 2.4s | -
 | Cotton Candy | ![image](https://i.imgur.com/9HujuwY.png) | 2 | 0.5 | 0.4s | -
@@ -17,8 +18,9 @@
 | Ice Cream Cone | ![image](https://i.imgur.com/PfELpi4.png) (Shapeless) | 4 | 2.4 | 1.2s | -
 | Ice Pop | ![image](https://i.imgur.com/8wvAiuQ.png) | 2 | 0.6 | 0.8s | Slowness III (5s)
 | Magic Bean | ![image](https://i.postimg.cc/522r2L5z/SCR-20251012-txkv.png) | 1 | 0.5 | 0.6s | -
-| Milk Chocolate Bar | ![image](https://i.imgur.com/mYAKi94.png) | 4 | 3.5 | 0.8s | -
 | "Mango" | ![image](https://i.imgur.com/OVz2PU7.png) (Shapeless) | 4 | 2.4 | 1.6s | -
+| Milk Chocolate Bar | ![image](https://i.imgur.com/mYAKi94.png) | 4 | 3.5 | 0.8s | -
+| Moldy Block of Beans | ![image](https://i.postimg.cc/SxSFWdkq/SCR-20251102-okkl.png) | 3 | 3 | 2.4s | Nausea (10s)
 | Mud Pie | ![image](https://i.imgur.com/JFwI8A0.png) (Shapeless) | 4 | 2.5 | 2.4s | -
 | Nugget of Butter | ![image](https://i.imgur.com/q7aohWB.png) (Shapeless) | 1 | 0.5 | 0.4s | -
 | Orange Chocolate Bar | ![image](https://i.imgur.com/iGE4hAa.png) | 4 | 4 | 0.8s | -
