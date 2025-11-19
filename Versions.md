@@ -1,9 +1,9 @@
 ## 1.21
 
-### 1.21.9 - 1.21.10
+### 1.21.9 - 1.21.11
 | Minecraft Version | Data Pack Version | Mod Version |
 | :--: | :--: | :--: |
-| 1.21.9 - 25w46a | [v4.1.0-beta6](https://modrinth.com/datapack/silly-eatables/version/v4.1.0-beta6) | N/A |
+| 1.21.9 - 1.21.11-pre1 | [v4.1.0-pre1](https://modrinth.com/datapack/silly-eatables/version/v4.1.0-pre1) | N/A |
 | **1.21.9 - 1.21.10** | [**v4.0.0**](https://modrinth.com/datapack/silly-eatables/version/v4.0.0) | [**v4.0.1+mod**](https://modrinth.com/datapack/silly-eatables/version/v4.0.1+mod)
 | 1.21.9-pre2 - 1.21.9-rc1 | [v4.0.0-pre4](https://modrinth.com/datapack/silly-eatables/version/v4.0.0-pre4) | N/A |
 | 25w36a - 1.21.9-pre1 | [v4.0.0-pre3](https://modrinth.com/datapack/silly-eatables/version/v4.0.0-pre3) | N/A |
