@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v4.1.0. Earlier versions will not have all of these recipes, or the recipes and values may have changed.**
+**NOTE: This list is correct as of v4.2.0-beta4. Earlier versions will not have all of these recipes, or the recipes and values may have changed.**
 
 ***
 
@@ -12,7 +12,8 @@
 | Cursed Bean | ![image](https://i.postimg.cc/httYtT8T/SCR-20251012-txnq.png) | 1 | 0.1 | 0.6s | Wither III (5s)
 | Dark Chocolate Bar | ![image](https://i.imgur.com/ey1RIn7.png) | 4 | 4.5 | 0.8s | -
 | Dirt Cake | ![image](https://i.imgur.com/aq6QBLv.png) | 5 | 3 | 2.4s | -
-| Dragon Cake | ![image](https://i.imgur.com/mG6T3N2.png) | 8 | 10 | 2.4s | Levitation III (3s), Speed III (1m), Resistance III (30s), Strength II (15s)
+| Dragon Cake | ![image](https://i.imgur.com/mG6T3N2.png) | 8 | 10 | 3.2s | Levitation III (3s), Speed III (1m), Resistance III (30s), Strength II (15s)
+| Dried Ghast | ![image](https://i.postimg.cc/BbqpYgj1/SCR-20260115-nmbc.png) | 6 | 8 | 2.4s | Levitation III (4s)
 | Enchanted Golden Carrot | ![image](https://i.imgur.com/I6Bz4Be.png) | 6 | 14.4 | 1.6s | Absorption II (1m), Regeneration II (40s), Fire Resistance I & Resistance I (2m), Slowness V (20s)
 | Explosive Treat | ![image](https://i.imgur.com/br45b1l.png) (Shapeless) | 2 | 0.5 | 1.6s | Instant Damage + 4s cooldown
 | Ice Cream Cone | ![image](https://i.imgur.com/PfELpi4.png) (Shapeless) | 4 | 2.4 | 1.2s | -
