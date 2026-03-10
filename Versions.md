@@ -3,14 +3,14 @@
 ### 26.1
 | Minecraft Version | Data Pack Version | Mod Version |
 | :--: | :--: | :--: |
-| 26.1-snap-1 - 26.1-snap-11 | [v4.2.0-pre3](https://modrinth.com/datapack/silly-eatables/version/v4.2.0-pre3) | N/A |
+| 26.1-snap-1 - 26.1-pre-1 | [v4.2.0-pre4](https://modrinth.com/datapack/silly-eatables/version/v4.2.0-pre4) | N/A |
 
 ## 1.21
 
 ### 1.21.9 - 1.21.11
 | Minecraft Version | Data Pack Version | Mod Version |
 | :--: | :--: | :--: |
-| 1.21.9 - 1.21.11 | [v4.2.0-pre3](https://modrinth.com/datapack/silly-eatables/version/v4.2.0-pre3) | N/A |
+| 1.21.9 - 1.21.11 | [v4.2.0-pre4](https://modrinth.com/datapack/silly-eatables/version/v4.2.0-pre4) | N/A |
 | **1.21.9 - 1.21.11** | [**v4.1.0**](https://modrinth.com/datapack/silly-eatables/version/v4.1.0) | [**v4.1.0+mod**](https://modrinth.com/datapack/silly-eatables/version/v4.1.0+mod)
 | 1.21.9-pre2 - 1.21.9-rc1 | [v4.0.0-pre4](https://modrinth.com/datapack/silly-eatables/version/v4.0.0-pre4) | N/A |
 | 25w36a - 1.21.9-pre1 | [v4.0.0-pre3](https://modrinth.com/datapack/silly-eatables/version/v4.0.0-pre3) | N/A |
