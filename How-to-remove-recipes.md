@@ -15,8 +15,8 @@ Are there recipes in Silly Eatables that don’t interest you? No problem! Follo
 ```
 {
   "pack": {
-    "min_format": 88,
-    "max_format": 88,
+    "min_format": 101,
+    "max_format": 107,
     "description": "Disable Recipes"
   },
   "filter": {
