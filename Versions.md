@@ -3,7 +3,8 @@
 ### 26.3
 | Minecraft Version | Data Pack Version | Mod Version |
 | :--: | :--: | :--: |
-| 26.3-snap-4 | [v5.0.0-beta.1](https://modrinth.com/datapack/silly-eatables/version/v5.0.0-beta.1) | N/A |
+| 26.3-snap-4 - 26.3-snap-5 | [v5.0.0-beta.2](https://modrinth.com/datapack/silly-eatables/version/v5.0.0-beta.2) | N/A |
+| 26.3-snap-1 - 26.3-snap-3 | Unreleased | N/A |
 
 ### 26.1 - 26.2
 | Minecraft Version | Data Pack Version | Mod Version |
