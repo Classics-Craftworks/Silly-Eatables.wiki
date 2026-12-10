@@ -1,9 +1,9 @@
 ## 2026
 
-### 26.3 - 26.4
+### 26.3 - 26.4.1
 | Minecraft Version | Data Pack Version | Mod Version |
 | :--: | :--: | :--: |
-| **26.3 - 26.4** | [**v5.1.0**](https://modrinth.com/datapack/silly-eatables/version/v5.1.0) | [**v5.1.0+mod**](https://modrinth.com/datapack/silly-eatables/version/v5.1.0+mod)
+| **26.3 - 26.4.1** | [**v5.1.0**](https://modrinth.com/datapack/silly-eatables/version/v5.1.0) | [**v5.1.0+mod**](https://modrinth.com/datapack/silly-eatables/version/v5.1.0+mod)
 | 26.3-pre-3 - 26.3-rc-3 | [v5.0.0-rc.1](https://modrinth.com/datapack/silly-eatables/version/v5.0.0-rc.1) | N/A |
 | 26.3-pre-1 - 26.3-pre-2 | [v5.0.0-pre.8](https://modrinth.com/datapack/silly-eatables/version/v5.0.0-pre.8) | N/A |
 | 26.3-snap-7 - 26.3-snap-10 | [v5.0.0-pre.4](https://modrinth.com/datapack/silly-eatables/version/v5.0.0-pre.4) | N/A |
